@@ -41,7 +41,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/backports.zstd-1.8.0-py314h723298c_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-hbd8a1cb_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/certifi-2026.10.23-pyhd8ed1ab_3.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/check-jsonschema-0.39.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/check-jsonschema-0.40.0-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/click-8.5.1-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/cpython-3.15.2-py315hd8ed1ab_100.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/h2-4.4.1-pyhcf101f3_0.conda
@@ -461,9 +461,9 @@ packages:
   run_exports: {}
   size: 13539
   timestamp: 1793720135524
-- conda: https://conda.anaconda.org/conda-forge/noarch/check-jsonschema-0.39.0-pyh5ded981_0.conda
-  sha256: 0daeb33c45fa118f80f5c6c2b870f10a97fe42b0ae8f11655604266a02b33a2b
-  md5: 64997b9b20415b832a42ca7bb7311db3
+- conda: https://conda.anaconda.org/conda-forge/noarch/check-jsonschema-0.40.0-pyh5ded981_0.conda
+  sha256: 517595f5d024bbb03363bd696888fd2cb21238ca05ac6084e768b20b42344d7c
+  md5: fb875239406c1bfba14e248125f3dacb
   depends:
   - python >=3.11
   - ruamel.yaml >=0.18.10,<0.20.0
@@ -475,8 +475,8 @@ packages:
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 334855
-  timestamp: 1793737501503
+  size: 349108
+  timestamp: 1795898400958
 - conda: https://conda.anaconda.org/conda-forge/noarch/click-8.5.1-pyh5ded981_0.conda
   sha256: f26981878e8ccdc82fc9025d25997aff119080486e5d089948cb718d428d8cb0
   md5: d996564510ceb5744c225b93891316dc
