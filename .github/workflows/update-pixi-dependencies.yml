@@ -128,7 +128,7 @@ jobs:
       - name: Mint a GitHub App installation token
         id: app-token
         if: ${{ !inputs.dry-run }}
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.app-client-id }}
           private-key: ${{ secrets.app-private-key }}
@@ -140,14 +140,14 @@ jobs:
           token: ${{ steps.app-token.outputs.token || github.token }}
 
       - name: Install pixi from the workspace's .envrc
-        uses: TomBorglum/actions/direnv/setup@0ab5ec0348d197ff309c3a1a4bac6cda1a88e374 # v3.3.0
+        uses: TomBorglum/actions/direnv/setup@620f7172e46c5efa21265da290d3864f44e60850 # v3.4.0
         with:
           working-directory: ${{ inputs.working-directory }}
           stub-directives: ${{ inputs.stub-directives }}
 
       - name: Upgrade pixi dependencies
         id: upgrade
-        uses: TomBorglum/actions/pixi/upgrade-dependencies@0ab5ec0348d197ff309c3a1a4bac6cda1a88e374 # v3.3.0
+        uses: TomBorglum/actions/pixi/upgrade-dependencies@620f7172e46c5efa21265da290d3864f44e60850 # v3.4.0
         with:
           working-directory: ${{ inputs.working-directory }}
           pinning-strategy: ${{ inputs.pinning-strategy }}
