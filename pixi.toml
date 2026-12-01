@@ -22,4 +22,4 @@ platforms = ["linux-64"]
 # check-jsonschema reads YAML natively, so a failure names the caller's own config file. A
 # validator reading the yq-converted JSON would report a position in a file the caller
 # never wrote.
-check-jsonschema = "==0.39.0"
+check-jsonschema = "==0.40.0"
