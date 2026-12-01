@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.1](https://github.com/TomBorglum/workflows/compare/v2.1.0...v2.1.1) (2026-12-01)
+
+
+### Dependencies
+
+* Bump the actions group with 5 updates ([#35](https://github.com/TomBorglum/workflows/issues/35)) ([ea228db](https://github.com/TomBorglum/workflows/commit/ea228db06d463c4872679721552665b3a91e1f97))
+* Bump the actions group with 5 updates ([#37](https://github.com/TomBorglum/workflows/issues/37)) ([29a8ba9](https://github.com/TomBorglum/workflows/commit/29a8ba98aa983851b91d785e32926142e044b4da))
+* update pixi dependencies ([#38](https://github.com/TomBorglum/workflows/issues/38)) ([f852059](https://github.com/TomBorglum/workflows/commit/f8520598102d2eb83de4592c6f19ef9a5e75b0d1))
+
 ## [2.1.0](https://github.com/TomBorglum/workflows/compare/v2.0.1...v2.1.0) (2026-11-18)
 
 
