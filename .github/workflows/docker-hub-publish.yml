@@ -105,7 +105,7 @@ jobs:
 
       # From the pixi workspace in the checkout above, never the runner image.
       - name: Provide the config validator
-        uses: TomBorglum/actions/direnv/setup@620f7172e46c5efa21265da290d3864f44e60850 # v3.4.0
+        uses: TomBorglum/actions/direnv/setup@513916a2030301a5d621bc74f170f6cc5d223cbb # v3.5.0
         with:
           working-directory: workflow-source
 
@@ -613,7 +613,7 @@ jobs:
 
       # Before regctl-installer, and load-bearing: that installer verifies its download
       # against regclient's cosign signature only `if [ -x "$(command -v cosign)" ]`.
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - uses: regclient/actions/regctl-installer@dd58ad94f76adb73d8ac1bf75ed25f01545d5b32 # v0.2.0
         with:
@@ -624,7 +624,7 @@ jobs:
       # exists, so its live window is only as long as the steps that need it.
       - name: Assume the release role
         id: creds
-        uses: TomBorglum/actions/aws/assume-role@620f7172e46c5efa21265da290d3864f44e60850 # v3.4.0
+        uses: TomBorglum/actions/aws/assume-role@513916a2030301a5d621bc74f170f6cc5d223cbb # v3.5.0
         with:
           # A secret, because the runner echoes this `with:` block into the log before the
           # action runs: an input would publish the account id on every release.
