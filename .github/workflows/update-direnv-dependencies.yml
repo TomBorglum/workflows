@@ -121,7 +121,7 @@ jobs:
 
       - name: Upgrade the pinned pixi version
         id: upgrade
-        uses: TomBorglum/actions/direnv/upgrade-pixi@620f7172e46c5efa21265da290d3864f44e60850 # v3.4.0
+        uses: TomBorglum/actions/direnv/upgrade-pixi@513916a2030301a5d621bc74f170f6cc5d223cbb # v3.5.0
         with:
           working-directory: ${{ inputs.working-directory }}
 
