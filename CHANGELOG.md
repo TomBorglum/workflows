@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.1.1](https://github.com/TomBorglum/workflows/compare/v2.1.0...v2.1.1) (2026-12-14)
+
+
+### Dependencies
+
+* Bump the actions group with 5 updates ([#35](https://github.com/TomBorglum/workflows/issues/35)) ([ea228db](https://github.com/TomBorglum/workflows/commit/ea228db06d463c4872679721552665b3a91e1f97))
+* Bump the actions group with 5 updates ([#37](https://github.com/TomBorglum/workflows/issues/37)) ([29a8ba9](https://github.com/TomBorglum/workflows/commit/29a8ba98aa983851b91d785e32926142e044b4da))
+* Bump the actions group with 6 updates ([#40](https://github.com/TomBorglum/workflows/issues/40)) ([74529da](https://github.com/TomBorglum/workflows/commit/74529da1ba29827634cb2a5d51b5c1654f2aa3f2))
+* update direnv-pinned tool versions ([#39](https://github.com/TomBorglum/workflows/issues/39)) ([2e4cdbe](https://github.com/TomBorglum/workflows/commit/2e4cdbe695ff787744c1894b1e17e582a43af5bc))
+* update pixi dependencies ([#38](https://github.com/TomBorglum/workflows/issues/38)) ([f852059](https://github.com/TomBorglum/workflows/commit/f8520598102d2eb83de4592c6f19ef9a5e75b0d1))
+
 ## [2.1.0](https://github.com/TomBorglum/workflows/compare/v2.0.1...v2.1.0) (2026-11-18)
 
 
