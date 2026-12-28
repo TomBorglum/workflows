@@ -105,7 +105,7 @@ jobs:
 
       # From the pixi workspace in the checkout above, never the runner image.
       - name: Provide the config validator
-        uses: TomBorglum/actions/direnv/setup@513916a2030301a5d621bc74f170f6cc5d223cbb # v3.5.0
+        uses: TomBorglum/actions/direnv/setup@f0b956b7349c1e96eeecbff2717667880e7b3c2d # v3.5.1
         with:
           working-directory: workflow-source
 
@@ -624,7 +624,7 @@ jobs:
       # exists, so its live window is only as long as the steps that need it.
       - name: Assume the release role
         id: creds
-        uses: TomBorglum/actions/aws/assume-role@513916a2030301a5d621bc74f170f6cc5d223cbb # v3.5.0
+        uses: TomBorglum/actions/aws/assume-role@f0b956b7349c1e96eeecbff2717667880e7b3c2d # v3.5.1
         with:
           # A secret, because the runner echoes this `with:` block into the log before the
           # action runs: an input would publish the account id on every release.
